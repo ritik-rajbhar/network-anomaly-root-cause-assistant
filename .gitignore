@@ -37,15 +37,5 @@ reports/*.pdf
 Thumbs.db
 
 # ---- Local dataset copies (datasets live outside the repo, in ../datasets) ----
-datasets/
 *.log
 setup.ps1
-
-# ---- Reference papers (kept locally, never committed) ----
-*.pdf
-Enhanced_Network_Anomaly_Detection_Based_on_Deep_Neural_Networks.pdf
-s10618-026-01235-6.pdf
-2305.15778v4.pdf
-2408.13729v2.pdf
-2502.08224v1.pdf
-techrxiv.174016565.57888427_v1.pdf
