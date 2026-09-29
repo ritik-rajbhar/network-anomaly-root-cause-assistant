@@ -307,7 +307,7 @@ async def detectors_status() -> dict:
             "fitted": pipeline.detector_report is not None,
             "report": vars(pipeline.detector_report) if pipeline.detector_report else {},
         },
-        "vajra_ml":          {"models_dir": "Vajra_SIH/ml_models"},
+        "vajra_ml":          {"models_dir": "Vajra_ML/ml_models"},
         "hdfs_log_replay":   {
             "enabled": pipeline._hdfs_df is not None,
             "events":  len(pipeline._hdfs_df) if pipeline._hdfs_df is not None else 0,

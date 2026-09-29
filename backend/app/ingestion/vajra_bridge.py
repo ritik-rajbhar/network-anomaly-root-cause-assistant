@@ -1,10 +1,10 @@
-"""Vajra_SIH ML model bridge.
+"""Vajra_ML ML model bridge.
 
-Loads the real trained models from Vajra_SIH/ml_models/ (*.pkl, *.joblib) via
+Loads the real trained models from Vajra_ML/ml_models/ (*.pkl, *.joblib) via
 MLModelManager and converts their threat predictions into our canonical Event type.
 
 STACK DECISION:
-- We do NOT import UnifiedLogger, kafka_bridge, or soar_engine from Vajra_SIH.
+- We do NOT import UnifiedLogger, kafka_bridge, or soar_engine from Vajra_ML.
   Those belong to the old inline-firewall stack.  Our EventBus / FastAPI / Socket.IO
   is the new stack.
 - We import only MLModelManager (pure sklearn / joblib — no conflicting deps).
@@ -61,9 +61,9 @@ def _purge_legacy_ml_file_log() -> None:
     except OSError:
         pass
 
-# ---- locate Vajra_SIH relative to this file ----
-# backend/app/ingestion/vajra_bridge.py -> repo root is [3] parents -> ../Vajra_SIH
-_VAJRA_DIR = Path(__file__).resolve().parents[4] / "Vajra_SIH"
+# ---- locate Vajra_ML relative to this file ----
+# backend/app/ingestion/vajra_bridge.py -> repo root is [3] parents -> ../Vajra_ML
+_VAJRA_DIR = Path(__file__).resolve().parents[4] / "Vajra_ML"
 _MODELS_DIR = _VAJRA_DIR / "ml_models"
 
 _manager = None
@@ -71,17 +71,17 @@ _load_attempted = False
 
 
 def _get_manager():
-    """Lazy-load MLModelManager from Vajra_SIH on first call."""
+    """Lazy-load MLModelManager from Vajra_ML on first call."""
     global _manager, _load_attempted
     if _load_attempted:
         return _manager
     _load_attempted = True
 
     if not _VAJRA_DIR.exists():
-        print(f"[VajraBridge] Vajra_SIH not found at {_VAJRA_DIR}. ML bridge disabled.")
+        print(f"[VajraBridge] Vajra_ML not found at {_VAJRA_DIR}. ML bridge disabled.")
         return None
 
-    # Inject Vajra_SIH into sys.path so we can import its module directly
+    # Inject Vajra_ML into sys.path so we can import its module directly
     vajra_str = str(_VAJRA_DIR)
     if vajra_str not in sys.path:
         sys.path.insert(0, vajra_str)

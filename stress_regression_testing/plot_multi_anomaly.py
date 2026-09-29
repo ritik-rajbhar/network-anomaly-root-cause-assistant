@@ -49,7 +49,7 @@ def main():
     plt.tight_layout()
     
     # Save the plot
-    out_dir = Path("/Users/agam1092005/Desktop/TechM_Code/vajra-rca/stress_regression_testing/graphs")
+    out_dir = Path(__file__).resolve().parent / "graphs"
     out_dir.mkdir(parents=True, exist_ok=True)
     plot_path = out_dir / "multi_anomaly_showcase.png"
     plt.savefig(plot_path, dpi=150)

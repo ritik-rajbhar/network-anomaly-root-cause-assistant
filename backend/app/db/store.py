@@ -1,4 +1,4 @@
-"""PostgreSQL-backed incident ledger + audit trail (the spec's 'Auditable Incident Trail').
+"""PostgreSQL-backed incident ledger + audit trail (the 'Auditable Incident Trail' requirement).
 
 Records incidents, their ranked hypotheses/evidence, generated recommendations,
 human actions and resolution state — a non-repudiable, queryable history.

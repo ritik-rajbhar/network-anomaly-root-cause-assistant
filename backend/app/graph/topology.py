@@ -123,7 +123,7 @@ class TopologyGraph:
 
         return self
 
-    # ---- traversal (spec: upstream/downstream/blast radius/path) ----
+    # ---- traversal (requirement: upstream/downstream/blast radius/path) ----
     def upstream_dependencies(self, node: str) -> list[str]:
         with tracing.span("topology.upstream_dependencies", node=node):
             if self.driver is None:

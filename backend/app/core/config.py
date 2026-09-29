@@ -12,7 +12,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 # Repo layout:  <repo>/backend/app/core/config.py  -> repo root is parents[3]
 BACKEND_DIR = Path(__file__).resolve().parents[2]
 REPO_DIR = BACKEND_DIR.parent
-# Datasets live OUTSIDE the repo (they are 24GB and git-ignored): TechM_Code/datasets
+# Datasets live OUTSIDE the repo (they are 24GB and git-ignored): ../datasets next to the repo
 WORKSPACE_DIR = REPO_DIR.parent
 DEFAULT_DATASETS = WORKSPACE_DIR / "datasets"
 
@@ -30,7 +30,7 @@ class Settings(BaseSettings):
     port: int = 8000
     cors_origins: list[str] = ["http://localhost:3000", "http://127.0.0.1:3000"]
 
-    # ---- target winner's stack infra ----
+    # ---- infrastructure services ----
     postgres_url: str = "postgresql://postgres:postgres@localhost:5432/vajra_rca"
     neo4j_uri: str = "bolt://localhost:7687"
     neo4j_user: str = "neo4j"

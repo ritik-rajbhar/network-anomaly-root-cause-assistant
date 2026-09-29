@@ -2,7 +2,7 @@
 import { Check, Loader2 } from "lucide-react";
 
 // The real LangGraph pipeline order (backend/app/agents/graph.py).
-// Labels are judge-facing: what each agent is actually doing.
+// Labels are user-facing: what each agent is actually doing.
 export const AGENT_STAGES: { key: string; label: string }[] = [
   { key: "coordinator", label: "Correlating signals" },
   { key: "metric", label: "Analyzing metrics" },

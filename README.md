@@ -36,8 +36,6 @@
 - [Testing](#testing)
 - [Roadmap](#roadmap)
 
-Demo Video Link - https://youtu.be/fyJqzQ4Napk
-
 ---
 
 ## What is Vajra RCA?
@@ -1241,7 +1239,7 @@ vajra-rca/
 Place the real datasets at `../datasets` relative to the project root:
 
 ```
-TechM_Code/
+BTP/
 ├── datasets/
 │   ├── KDDTrain+/
 │   │   ├── KDDTrain+.txt
@@ -1563,7 +1561,7 @@ python scripts/verify_e2e.py
 
 <div align="center">
 
-**Built for the Network Anomaly Root-Cause Assistant Challenge**
+**B.Tech Final Year Project, Netaji Subhas University of Technology (NSUT)**
 
 *Vajra (वज्र) — Sanskrit for "thunderbolt" or "diamond" — symbolizing both the speed of detection and the unbreakable transparency of evidence.*
 

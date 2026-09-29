@@ -15,7 +15,7 @@ now raises a *separate* incident for each such node — an incident storm for on
 cause. Example: Postgres goes down → `orders` service and `api-gateway` both light up →
 two (or more) incidents, none of which names the actual root.
 
-The challenge statement explicitly requires using *"topology or dependency data to
+The project requirements explicitly require using *"topology or dependency data to
 understand impact paths across network or system components."* This feature satisfies that:
 collapse the fan-out into **one** incident centered on the shared upstream, with the
 affected dependents recorded as its blast radius.

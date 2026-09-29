@@ -1,6 +1,6 @@
 """Kitsune online network anomaly detector.
 
-Ported from Vajra_SIH/kitsune_engine.py.
+Adapted from an earlier prototype.
 Algorithm: Mirsky et al. "Kitsune: An Ensemble of Autoencoders for Online Network Intrusion Detection" (NDSS 2018).
 
 Changes from original:

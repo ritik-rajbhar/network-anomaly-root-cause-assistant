@@ -1,7 +1,7 @@
 """Deterministic, decomposable causal scoring + evidence taxonomy.
 
 The score is intentionally transparent (each component is named and additive) so
-the UI can show *why* a hypothesis ranks where it does — the spec's requirement to
+the UI can show *why* a hypothesis ranks where it does — the project requirement to
 "avoid presenting an uncertain hypothesis as an absolute conclusion" and to keep
 the confidence "explainable and decomposable".
 """
@@ -10,7 +10,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from enum import Enum
 
-# --- Scoring weights (from the Architecture doc's "Statistical and Temporal Scoring") ---
+# --- Scoring weights (statistical and temporal scoring) ---
 W_CONFIG_WITHIN_WINDOW = 30    # a config change on/upstream of the node just before the anomaly
 W_DIRECT_UPSTREAM_DEP = 30     # a real dependency path supports propagation
 W_CONFIRMED_MATCH = 30         # confirmed direct evidence (signature/label/diff directly matches)
@@ -105,7 +105,7 @@ def apply_feedback_boosts(hypotheses: list[dict], focal_node: str,
     return hypotheses
 
 
-# Risk tiers for recommendations (spec: distinguish diagnostic / low-risk / high-impact).
+# Risk tiers for recommendations (requirement: distinguish diagnostic / low-risk / high-impact).
 class RiskTier(str, Enum):
     DIAGNOSTIC = "diagnostic"
     LOW_RISK = "low_risk"

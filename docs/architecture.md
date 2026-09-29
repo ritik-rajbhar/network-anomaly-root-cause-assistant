@@ -2,7 +2,7 @@
 
 ## The shift: from inline defense to root-cause diagnostics
 
-The predecessor system (`../Vajra_SIH`, reference only) was an **inline active-defense
+An earlier prototype was an **inline active-defense
 firewall**: `Inspect Packet → Detect Threat → Block Source`. Its detection engines
 (Kitsune online anomaly detection, ML models, Suricata) and ingestion pipelines are
 valuable, but the objective has changed.

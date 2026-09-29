@@ -13,7 +13,7 @@
 - No mock/hardcoded/simulated data — attribution derives from real scored flows only.
 - Backend venv is python3.12 at `backend/.venv`; run pytest via `backend/.venv/bin/python -m pytest`.
 - Disk budget ~12GB free — do NOT add heavy deps in the core; SHAP (Task 7) is optional and must degrade gracefully if absent.
-- Every score component stays named and additive (spec: confidence must be explainable/decomposable).
+- Every score component stays named and additive (requirement: confidence must be explainable/decomposable).
 - Frontend: this is a modified Next.js — read `frontend/node_modules/next/dist/docs/` before writing/altering any Next-specific code. The change here is a plain React component edit, no Next APIs.
 
 ---

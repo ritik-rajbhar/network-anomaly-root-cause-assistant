@@ -1,6 +1,6 @@
 # Vajra RCA — Demo Runbook
 
-Step-by-step guide for running the complete system and demonstrating it to judges.
+Step-by-step guide for running the complete system and demonstrating it to evaluators.
 
 ---
 
@@ -222,4 +222,4 @@ All signal sources are real dataset records or real system events. Zero mocks.
 | Kitsune not detecting | Wait 33 seconds for warmup (1000 packets at 30/s) |
 | Grafana shows no data | Prometheus scrape target: check `http://localhost:9090/targets` |
 | Gemini fallback used | Set `VAJRA_GOOGLE_API_KEY` in `.env` — deterministic fallback still works |
-| ML models not loading | Check `Vajra_SIH/ml_models/` exists relative to repo root |
+| ML models not loading | Check `Vajra_ML/ml_models/` exists relative to repo root |
